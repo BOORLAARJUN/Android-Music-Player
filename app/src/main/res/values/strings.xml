@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Music_player</string>
+    <string name="album_art_for_selected_song">Album art for selected song</string>
+    <string name="song_title">Song Title</string>
+    <string name="artist_name">Artist Name</string>
+    <string name="pause">Pause</string>
+    <string name="play_selected_song">Play Selected Song</string>
+    <string name="img">Img</string>
+    <string name="song_item_title">Song Title</string>
+    <string name="song_item_artist">Artist Name</string>
+    <string name="forward">Forward\n</string>
+    <string name="back">Backward\n</string>
+</resources>
